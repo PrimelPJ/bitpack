@@ -1,0 +1,14 @@
+{
+  "employees": [
+    {"id": 1, "name": "Alice Chen", "dept": "Engineering", "salary": 95000, "city": "Toronto", "skills": ["TypeScript", "Python", "SQL"]},
+    {"id": 2, "name": "Bob Okafor", "dept": "Product", "salary": 110000, "city": "Vancouver", "skills": ["Figma", "SQL", "Analytics"]},
+    {"id": 3, "name": "Priya Sharma", "dept": "Engineering", "salary": 88000, "city": "Calgary", "skills": ["Rust", "C++", "TypeScript"]},
+    {"id": 4, "name": "James Wu", "dept": "Sales", "salary": 72000, "city": "Toronto", "skills": ["CRM", "Salesforce", "Excel"]},
+    {"id": 5, "name": "Sara Nielsen", "dept": "Engineering", "salary": 102000, "city": "Montreal", "skills": ["Go", "Kubernetes", "TypeScript"]},
+    {"id": 6, "name": "Carlos Rivera", "dept": "Product", "salary": 91000, "city": "Calgary", "skills": ["SQL", "Tableau", "Python"]},
+    {"id": 7, "name": "Fatima Al-Hassan", "dept": "Sales", "salary": 79000, "city": "Vancouver", "skills": ["HubSpot", "Excel", "CRM"]},
+    {"id": 8, "name": "Liam Park", "dept": "Engineering", "salary": 81000, "city": "Toronto", "skills": ["React", "TypeScript", "Node.js"]},
+    {"id": 9, "name": "Nia Johnson", "dept": "Sales", "salary": 84000, "city": "Montreal", "skills": ["Salesforce", "Excel", "HubSpot"]},
+    {"id": 10, "name": "Ethan Nguyen", "dept": "Product", "salary": 99000, "city": "Calgary", "skills": ["SQL", "Python", "Figma"]}
+  ]
+}
